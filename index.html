@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="RexEsports tournament hub, leaderboards, teams, players, schedules, results, news, and admin demo dashboard.">
+    <title>RexEsports | Professional Esports Hub</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#/">
+          <span class="brand-mark">RX</span>
+          <span><strong>Rex</strong>Esports</span>
+        </a>
+        <button class="nav-toggle icon-btn" aria-label="Open navigation" data-nav-toggle>
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="main-nav" data-nav>
+          <a href="#/">Home</a>
+          <a href="#/tournaments">Tournaments</a>
+          <a href="#/schedule">Schedule</a>
+          <a href="#/leaderboard">Point Table</a>
+          <a href="#/teams">Teams</a>
+          <a href="#/players">Players</a>
+          <a href="#/news">News</a>
+          <a href="#/admin">Admin</a>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle dark and light mode">
+          <span class="sun">Light</span>
+          <span class="moon">Dark</span>
+        </button>
+      </header>
+
+      <main id="app" class="app" tabindex="-1"></main>
+
+      <footer class="footer">
+        <div>
+          <a class="brand footer-brand" href="#/"><span class="brand-mark">RX</span><span><strong>Rex</strong>Esports</span></a>
+          <p>Professional BGMI-style tournament coverage with live tables, team profiles, player rankings, and match intelligence.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#/tournaments">Tournaments</a>
+          <a href="#/leaderboard">Leaderboard</a>
+          <a href="#/news">Newsroom</a>
+          <a href="#/admin">Admin</a>
+        </div>
+        <div class="socials" aria-label="Social links">
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Discord">DC</a>
+          <a href="#" aria-label="X">X</a>
+        </div>
+      </footer>
+    </div>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
